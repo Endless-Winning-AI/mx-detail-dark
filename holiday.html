@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Holiday Shine · 20% Off · Most Excellent Auto Detail</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Holiday Shine: 20% off The Full Detail and Ultimate Interior through Dec 24. Mobile detailing in Orlando and Central Florida.">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/images/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Holiday Shine · 20% Off at MX Detail">
+  <meta property="og:description" content="20% off The Full Detail & Ultimate Interior through Dec 24. We come to you.">
+  <meta property="og:image" content="https://mxdetail.com/assets/images/og-image.jpg">
+  <meta property="og:url" content="https://mxdetail.com/holiday.html">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&family=Heebo:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/dark-mode.css">
+</head>
+<body>
+
+  <!-- Skip Navigation -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ═══ Top Info Bar ═══ -->
+  <div class="top-bar" role="complementary" aria-label="Business hours">
+    <div class="container">
+      <span class="top-bar-hours">Mon–Sat 7am–6pm &nbsp;|&nbsp; Closed Sundays</span>
+    </div>
+  </div>
+
+  <!-- ═══ Navbar ═══ -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <a href="index.html" class="nav-logo" aria-label="MX Detail Home">
+        <img src="assets/images/logo.png" alt="Most Excellent Auto Detail" class="nav-logo-img">
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="ceramic-pro.html">Ceramic Pro</a>
+        <a href="packages.html">Packages</a>
+        <a href="contact.html">Contact</a>
+        <a href="application.html">Apply for a Job</a>
+        <a href="book-now.html" class="nav-cta">Book Now</a>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-menu-overlay" id="mobileMenu" role="dialog" aria-label="Mobile menu">
+    <nav class="mobile-menu-nav">
+      <a href="index.html">Home</a>
+      <a href="ceramic-pro.html">Ceramic Pro</a>
+      <a href="packages.html">Packages</a>
+      <a href="contact.html">Contact</a>
+      <a href="book-now.html">Book Now</a>
+      <a href="application.html">Apply for a Job</a>
+    </nav>
+  </div>
+
+  <main id="main-content">
+
+    <!-- ═══ Hero Inner ═══ -->
+    <section class="hero hero-inner" style="background-image: url('assets/images/hero-mercedes-mansion.jpg');" aria-label="Page hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content container">
+        <h1>Holiday Shine <span class="accent">20% Off</span></h1>
+        <p class="hero-tagline">The Full Detail &nbsp;|&nbsp; Ultimate Interior &nbsp;|&nbsp; Through Dec 24</p>
+      </div>
+    </section>
+
+    <!-- ═══ Offer + Sign-up Form ═══ -->
+    <section class="section" aria-label="Holiday sign-up form">
+      <div class="container">
+        <div class="text-center">
+          <span class="section-badge">Limited Pre-Christmas Spots</span>
+          <h2>Claim Your Holiday Detail</h2>
+          <div class="section-divider"></div>
+          <p class="section-subtitle">We come to your home or office. Leave your info and we&rsquo;ll text you to lock in a time. Your 20% off is applied automatically.</p>
+        </div>
+
+        <form id="holidayForm" class="contact-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fullName">Full Name *</label>
+              <input type="text" id="fullName" name="fullName" required autocomplete="name" placeholder="John Smith">
+            </div>
+            <div class="form-group">
+              <label for="phone">Mobile Number *</label>
+              <input type="tel" id="phone" name="phone" required autocomplete="tel" placeholder="(407) 555-0123">
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" autocomplete="email" placeholder="john@example.com">
+            </div>
+            <div class="form-group">
+              <label for="vehicle">Vehicle (Year / Make / Model / Color)</label>
+              <input type="text" id="vehicle" name="vehicle" placeholder="2022 Toyota RAV4, Silver">
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="package">Package *</label>
+              <select id="package" name="package" required>
+                <option value="The Full Detail (3 hrs)">The Full Detail, inside &amp; out (20% off)</option>
+                <option value="Ultimate Interior Detail (2 hrs)">Ultimate Interior (20% off)</option>
+                <option value="The Mini Detail (2 hrs)">The Mini Detail</option>
+                <option value="Express Wash (1.5 hr)">Express Wash</option>
+                <option value="">Not sure, help me pick</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="addOn">Add-On</label>
+              <select id="addOn" name="addOn">
+                <option value="">None</option>
+                <option value="Pet Hair Removal">Pet Hair Removal</option>
+                <option value="Heavy Stain Treatment">Heavy Stain Treatment</option>
+                <option value="Engine Bay">Engine Bay</option>
+                <option value="Headlight Restoration">Headlight Restoration</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Best Time Window</label>
+            <div class="mx-chip-group" role="group" aria-label="Best time window">
+              <label class="mx-chip"><input type="checkbox" name="timeWindow" value="8–11 AM"><span>8–11 AM</span></label>
+              <label class="mx-chip"><input type="checkbox" name="timeWindow" value="11–1 PM"><span>11–1 PM</span></label>
+              <label class="mx-chip"><input type="checkbox" name="timeWindow" value="1–3 PM"><span>1–3 PM</span></label>
+              <label class="mx-chip"><input type="checkbox" name="timeWindow" value="3–5 PM"><span>3–5 PM</span></label>
+              <label class="mx-chip"><input type="checkbox" name="timeWindow" value="Anytime till 5PM"><span>Anytime</span></label>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="preferredDate">Preferred Date</label>
+              <input type="date" id="preferredDate" name="preferredDate">
+            </div>
+            <div class="form-group">
+              <label for="message">Address or Notes</label>
+              <input type="text" id="message" name="message" placeholder="Where's the car? Gate code, parking spot...">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="mx-optin">
+              <input type="checkbox" id="textOptIn" name="textOptIn" checked>
+              <span>Text me MX specials and openings. Msg &amp; data rates may apply. Reply STOP anytime.</span>
+            </label>
+          </div>
+
+          <!-- Honeypot -->
+          <div class="hp-field" aria-hidden="true">
+            <label for="website">Website</label>
+            <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+          </div>
+
+          <div class="text-center" style="margin-top: 8px;">
+            <button type="submit" id="submitBtn" class="btn btn-cta btn-lg" style="min-width: 280px;">
+              Claim My 20% Off
+            </button>
+          </div>
+
+          <div id="formStatus" style="margin-top: 24px; text-align: center; display: none;">
+            <div id="formMessageBox" style="display: inline-block; padding: 18px 28px; border-radius: 12px; max-width: 520px; width: 100%;">
+              <p id="formMessage" style="font-size: 1.15rem; font-weight: 600; margin: 0; line-height: 1.4;"></p>
+            </div>
+          </div>
+          <canvas id="confettiCanvas" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 99999;"></canvas>
+        </form>
+
+        <div class="text-center" style="margin-top: 48px;">
+          <p style="font-size: 1.125rem;">Rather just text us?</p>
+          <p style="margin-top: 12px;">
+            <a href="sms:+14027630660" class="btn btn-primary">Text (402) 763-0660</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══ Footer ═══ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col footer-col-brand">
+          <div class="footer-logo">
+            <img src="assets/images/logo.png" alt="Most Excellent Auto Detail" class="nav-logo-img">
+          </div>
+          <p class="tagline">Preserve | Protect | Enhance</p>
+          <div class="social-icons">
+            <a href="https://facebook.com/mostexcellentdetail/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+              <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+            </a>
+            <a href="https://instagram.com/officialmxdetail/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor"/></svg>
+            </a>
+            <a href="https://yelp.com/biz/most-excellent-auto-detailing-orlando" target="_blank" rel="noopener noreferrer" aria-label="Yelp">
+              <svg viewBox="0 0 16 16"><path d="m4.188 10.095.736-.17.073-.02A.813.813 0 0 0 5.45 8.65a1 1 0 0 0-.3-.258 3 3 0 0 0-.428-.198l-.808-.295a76 76 0 0 0-1.364-.493C2.253 7.3 2 7.208 1.783 7.14c-.041-.013-.087-.025-.124-.038a2.1 2.1 0 0 0-.606-.116.72.72 0 0 0-.572.245 2 2 0 0 0-.105.132 1.6 1.6 0 0 0-.155.309c-.15.443-.225.908-.22 1.376.002.423.013.966.246 1.334a.8.8 0 0 0 .22.24c.166.114.333.129.507.141.26.019.513-.045.764-.103l2.447-.566zm8.219-3.911a4.2 4.2 0 0 0-.8-1.14 1.6 1.6 0 0 0-.275-.21 2 2 0 0 0-.15-.073.72.72 0 0 0-.621.031c-.142.07-.294.182-.496.37-.028.028-.063.06-.094.089-.167.156-.353.35-.574.575q-.51.516-1.01 1.042l-.598.62a3 3 0 0 0-.298.365 1 1 0 0 0-.157.364.8.8 0 0 0 .007.301q0 .007.003.013a.81.81 0 0 0 .945.616l.074-.014 3.185-.736c.251-.058.506-.112.732-.242.151-.088.295-.175.394-.35a.8.8 0 0 0 .093-.313c.05-.434-.178-.927-.36-1.308M6.706 7.523c.23-.29.23-.722.25-1.075.07-1.181.143-2.362.201-3.543.022-.448.07-.89.044-1.34-.022-.372-.025-.799-.26-1.104C6.528-.077 5.644-.033 5.04.05q-.278.038-.553.104a8 8 0 0 0-.543.149c-.58.19-1.393.537-1.53 1.204-.078.377.106.763.249 1.107.173.417.41.792.625 1.185.57 1.036 1.15 2.066 1.728 3.097.172.308.36.697.695.857q.033.015.068.025c.15.057.313.068.469.032l.028-.007a.8.8 0 0 0 .377-.226zm-.276 3.161a.74.74 0 0 0-.923-.234 1 1 0 0 0-.145.09 2 2 0 0 0-.346.354c-.026.033-.05.077-.08.104l-.512.705q-.435.591-.861 1.193c-.185.26-.346.479-.472.673l-.072.11c-.152.235-.238.406-.282.559a.7.7 0 0 0-.03.314c.013.11.05.217.108.312q.046.07.1.138a1.6 1.6 0 0 0 .257.237 4.5 4.5 0 0 0 2.196.76 1.6 1.6 0 0 0 .349-.027 2 2 0 0 0 .163-.048.8.8 0 0 0 .278-.178.7.7 0 0 0 .17-.266c.059-.147.098-.335.123-.613l.012-.13c.02-.231.03-.502.045-.821q.037-.735.06-1.469l.033-.87a2.1 2.1 0 0 0-.055-.623 1 1 0 0 0-.117-.27Zm5.783 1.362a2.2 2.2 0 0 0-.498-.378l-.112-.067c-.199-.12-.438-.246-.719-.398q-.644-.353-1.295-.695l-.767-.407c-.04-.012-.08-.04-.118-.059a2 2 0 0 0-.466-.166 1 1 0 0 0-.17-.018.74.74 0 0 0-.725.616 1 1 0 0 0 .01.293c.038.204.13.406.224.583l.41.768q.341.65.696 1.294c.152.28.28.52.398.719q.036.057.068.112c.145.239.261.39.379.497a.73.73 0 0 0 .596.201 2 2 0 0 0 .168-.029 1.6 1.6 0 0 0 .325-.129 4 4 0 0 0 .855-.64c.306-.3.577-.63.788-1.006q.045-.08.076-.165a2 2 0 0 0 .051-.161q.019-.083.029-.168a.8.8 0 0 0-.038-.327.7.7 0 0 0-.165-.27"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Tampa</h4>
+          <p>Tampa, FL</p>
+          <a href="tel:8137588918">(813) 758-8918</a>
+          <a href="mailto:alex.weitkamp@yahoo.com">alex.weitkamp@yahoo.com</a>
+        </div>
+        <div class="footer-col">
+          <h4>Orlando</h4>
+          <p>Orlando, FL</p>
+          <a href="tel:+14027630660">(402) 763-0660</a>
+          <a href="mailto:ebenmxdetail@gmail.com">ebenmxdetail@gmail.com</a>
+        </div>
+        <div class="footer-col">
+          <h4>Hours</h4>
+          <p>Mon – Sat: 7am – 6pm</p>
+          <p>Sunday: Closed</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <a href="ceramic-pro.html">Ceramic Pro</a>
+          <a href="packages.html">Packages</a>
+          <a href="book-now.html">Book Now</a>
+          <a href="contact.html">Contact</a>
+          <a href="application.html">Apply for a Job</a>
+          <a href="privacy.html">Privacy Policy</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <script>document.write(new Date().getFullYear())</script> Most Excellent Auto Detail. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+
+  <script>
+  (function() {
+    // Airtable automation webhook ("Website Sign-Up → Business Sign-Ups")
+    var ENDPOINT = 'https://hooks.airtable.com/workflows/v1/genericWebhook/app15fyA54UK3aQT9/wflcj72CNqrtDKVNR/wtrgMl0WOejpRdrwP';
+    var params = new URLSearchParams(window.location.search);
+    var SOURCE = 'Holiday Flyer' + (params.get('src') ? ' - ' + params.get('src') : '');
+
+    var form = document.getElementById('holidayForm');
+    var btn = document.getElementById('submitBtn');
+    var statusDiv = document.getElementById('formStatus');
+    var msgEl = document.getElementById('formMessage');
+    if (!form) return;
+
+    var dateInput = document.getElementById('preferredDate');
+    if (dateInput) dateInput.setAttribute('min', new Date().toISOString().split('T')[0]);
+
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      var hp = document.getElementById('website');
+      if (hp && hp.value) return;
+
+      var fullName = form.fullName.value.trim();
+      var phone = form.phone.value.trim();
+      var email = form.email.value.trim();
+      if (!fullName || !phone) { showStatus('Please add your name and mobile number.', 'error'); return; }
+      if (phone.replace(/\D/g, '').length < 10) { showStatus('Please enter a valid mobile number.', 'error'); return; }
+      if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { showStatus('Please enter a valid email address.', 'error'); return; }
+
+      var windows = Array.prototype.map.call(form.querySelectorAll('input[name="timeWindow"]:checked'), function(c) { return c.value; });
+
+      var payload = {
+        source: SOURCE,
+        fullName: fullName,
+        phone: phone,
+        email: email,
+        vehicle: form.vehicle.value.trim(),
+        package: form.package.value,
+        addOn: form.addOn.value,
+        timeWindows: windows.join(', '),
+        preferredDate: form.preferredDate.value,
+        notes: form.message.value.trim(),
+        textOptIn: form.textOptIn.checked
+      };
+
+      btn.disabled = true;
+      btn.textContent = 'Sending...';
+      btn.style.opacity = '0.7';
+
+      // Form-encoded body = a "simple" request (no CORS preflight); Airtable's webhook accepts it.
+      var body = new URLSearchParams();
+      Object.keys(payload).forEach(function(k) { body.append(k, String(payload[k])); });
+      fetch(ENDPOINT, { method: 'POST', mode: 'no-cors', body: body })
+        .then(function() {
+          showStatus('You\u2019re in! We\u2019ll text you shortly to lock in your holiday detail.', 'success');
+          form.reset();
+          launchConfetti();
+        })
+        .catch(function() {
+          showStatus('Something went wrong. Please text us at (402) 763-0660 and we\u2019ll get you booked.', 'error');
+        })
+        .finally(function() {
+          btn.disabled = false;
+          btn.textContent = 'Claim My 20% Off';
+          btn.style.opacity = '1';
+        });
+    });
+
+    var box = document.getElementById('formMessageBox');
+
+    function showStatus(msg, type) {
+      statusDiv.style.display = 'block';
+      if (type === 'success') {
+        msgEl.innerHTML = '<span style="font-size:1.5rem;vertical-align:middle;margin-right:8px;">&#10003;</span>' + msg;
+        msgEl.style.color = '#fff';
+        box.style.background = 'linear-gradient(135deg, #16a34a, #22c55e)';
+        box.style.boxShadow = '0 4px 24px rgba(34,197,94,0.35)';
+        box.style.border = 'none';
+        box.style.animation = 'statusPop 0.4s cubic-bezier(0.34,1.56,0.64,1)';
+      } else {
+        msgEl.textContent = msg;
+        msgEl.style.color = '#fff';
+        box.style.background = 'linear-gradient(135deg, #dc2626, #e63946)';
+        box.style.boxShadow = '0 4px 24px rgba(220,38,38,0.3)';
+        box.style.border = 'none';
+        box.style.animation = 'statusPop 0.4s cubic-bezier(0.34,1.56,0.64,1)';
+      }
+      statusDiv.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+
+    function launchConfetti() {
+      var canvas = document.getElementById('confettiCanvas');
+      if (!canvas) return;
+      var ctx = canvas.getContext('2d');
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+
+      var pieces = [];
+      var colors = ['#007cba','#00a8e8','#003d6b','#0056a0','#ffffff','#b8d4ff'];
+      for (var i = 0; i < 150; i++) {
+        var isGlitter = Math.random() < 0.25;
+        pieces.push({
+          x: canvas.width * 0.5 + (Math.random() - 0.5) * canvas.width * 0.3,
+          y: canvas.height * 0.45,
+          vx: (Math.random() - 0.5) * 9,
+          vy: -Math.random() * 8 - 3,
+          w: isGlitter ? Math.random() * 3 + 2 : Math.random() * 8 + 4,
+          h: isGlitter ? Math.random() * 3 + 2 : Math.random() * 6 + 3,
+          color: isGlitter ? '#ffffff' : colors[Math.floor(Math.random() * colors.length)],
+          rot: Math.random() * 360,
+          rotV: (Math.random() - 0.5) * 6,
+          gravity: 0.12 + Math.random() * 0.05,
+          opacity: 1,
+          sparkle: isGlitter
+        });
+      }
+
+      var frame = 0;
+      var maxFrames = 210;
+      function draw() {
+        if (frame > maxFrames) { ctx.clearRect(0, 0, canvas.width, canvas.height); return; }
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        for (var i = 0; i < pieces.length; i++) {
+          var p = pieces[i];
+          p.x += p.vx;
+          p.y += p.vy;
+          p.vy += p.gravity;
+          p.vx *= 0.98;
+          p.rot += p.rotV;
+          if (frame > maxFrames - 40) p.opacity = Math.max(0, p.opacity - 0.03);
+          ctx.save();
+          ctx.translate(p.x, p.y);
+          ctx.rotate(p.rot * Math.PI / 180);
+          if (p.sparkle) {
+            ctx.globalAlpha = p.opacity * (0.3 + Math.abs(Math.sin(frame * 0.35 + i * 2)) * 0.7);
+          } else {
+            ctx.globalAlpha = p.opacity;
+          }
+          ctx.fillStyle = p.color;
+          if (p.sparkle) {
+            ctx.shadowColor = '#ffffff';
+            ctx.shadowBlur = 6;
+          }
+          ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+          ctx.restore();
+        }
+        frame++;
+        requestAnimationFrame(draw);
+      }
+      draw();
+    }
+  })();
+  </script>
+
+  <style>
+    @keyframes statusPop {
+      0% { transform: scale(0.8); opacity: 0; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+    @keyframes rainbowGlow {
+      0%, 100% { box-shadow: 0 0 18px 5px rgba(255,0,0,0.5), 0 0 36px 10px rgba(255,0,0,0.15); }
+      14% { box-shadow: 0 0 18px 5px rgba(255,140,0,0.5), 0 0 36px 10px rgba(255,140,0,0.15); }
+      28% { box-shadow: 0 0 18px 5px rgba(255,230,0,0.5), 0 0 36px 10px rgba(255,230,0,0.15); }
+      42% { box-shadow: 0 0 18px 5px rgba(0,200,80,0.5), 0 0 36px 10px rgba(0,200,80,0.15); }
+      57% { box-shadow: 0 0 18px 5px rgba(0,140,255,0.5), 0 0 36px 10px rgba(0,140,255,0.15); }
+      71% { box-shadow: 0 0 18px 5px rgba(100,0,255,0.5), 0 0 36px 10px rgba(100,0,255,0.15); }
+      85% { box-shadow: 0 0 18px 5px rgba(200,0,255,0.5), 0 0 36px 10px rgba(200,0,255,0.15); }
+    }
+  </style>
+
+  <style>
+    .mx-chip-group { display: flex; flex-wrap: wrap; gap: 10px; }
+    .mx-chip { cursor: pointer; }
+    .mx-chip input { position: absolute; opacity: 0; pointer-events: none; }
+    .mx-chip span { display: inline-block; padding: 10px 18px; border: 1px solid rgba(0,124,186,0.5); border-radius: 999px; font-weight: 500; transition: all .15s ease; }
+    .mx-chip input:checked + span { background: #007cba; border-color: #007cba; color: #fff; }
+    .mx-chip input:focus-visible + span { outline: 2px solid #00a8e8; outline-offset: 2px; }
+    .mx-optin { display: flex; gap: 12px; align-items: flex-start; font-weight: 400; cursor: pointer; }
+    .mx-optin span { text-transform: none; letter-spacing: normal; font-size: 0.95rem; }
+    .mx-optin input { width: 20px; height: 20px; margin-top: 3px; flex-shrink: 0; accent-color: #007cba; }
+  </style>
+</body>
+
+
+</html>
